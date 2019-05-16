@@ -1,4 +1,4 @@
-Test if a module is installed and available for import.
+### Test if a module is installed and available for import.
 
 ```powershell
 $Module = "Microsoft.Online.SharePoint.PowerShell"
@@ -12,3 +12,4 @@ else
     Write-Host "Module $($Module) is NOT installed"
 }
 ```
+***
