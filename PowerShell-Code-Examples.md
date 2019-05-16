@@ -9,7 +9,7 @@ if (Get-Module -ListAvailable -Name $Module)
 }
 else
 {
-    Write-Host "Module $($Module) is NOT installed"
+    throw "Module $($Module) is NOT installed" # Throw an error message and do not continue the rest of the code
 }
 ```
 ***
