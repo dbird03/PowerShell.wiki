@@ -1,11 +1,15 @@
-### Dynamically set the $ExportPath variable to the user's desktop
 
+### Get Windows Updates/Patches
+```powershell
+Get-Hotfix -ComputerName SEA-SRV-01 | Select-Object HotfixID, Description, InstalledOn | Sort-Object InstalledOn
+```
+
+### Dynamically set the $ExportPath variable to the user's desktop
 ```powershell
 $ExportPath = [System.Environment]::GetFolderPath([System.Environment+SpecialFolder]::Desktop) # This sets the export path to the user's desktop
 ```
 
 ### Test if a module is installed and available for import
-
 ```powershell
 $Module = "Microsoft.Online.SharePoint.PowerShell"
 
