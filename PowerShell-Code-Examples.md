@@ -1,3 +1,5 @@
+Test if a module is installed and available for import.
+
 ```powershell
 $Module = "Microsoft.Online.SharePoint.PowerShell"
 
