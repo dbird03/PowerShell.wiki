@@ -4,7 +4,7 @@
 $ExportPath = [System.Environment]::GetFolderPath([System.Environment+SpecialFolder]::Desktop) # This sets the export path to the user's desktop
 ```
 
-### Test if a module is installed and available for import.
+### Test if a module is installed and available for import
 
 ```powershell
 $Module = "Microsoft.Online.SharePoint.PowerShell"
