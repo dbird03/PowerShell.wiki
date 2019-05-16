@@ -1,3 +1,9 @@
+### Dynamically set the $ExportPath variable to the user's desktop
+
+```powershell
+$ExportPath = [System.Environment]::GetFolderPath([System.Environment+SpecialFolder]::Desktop) # This sets the export path to the user's desktop
+```
+
 ### Test if a module is installed and available for import.
 
 ```powershell
