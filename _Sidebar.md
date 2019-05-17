@@ -2,4 +2,6 @@
 
 [General PowerShell Notes](https://github.com/dbird03/PowerShell/wiki/General-PowerShell-Notes)
 
+[Visual Studio Code Notes](https://github.com/dbird03/PowerShell/wiki/Visual-Studio-Code-Notes)
+
 [Exchange PowerShell Notes](https://github.com/dbird03/PowerShell/wiki/Exchange-PowerShell-Notes)
