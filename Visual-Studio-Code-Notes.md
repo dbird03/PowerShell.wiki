@@ -1,4 +1,4 @@
-The following are notes on how to configure Visual Studio Code for to replace PowerShell ISE.
+##  Configuring Visual Studio Code to replace PowerShell ISE
 
 #### Set PowerShell as the default language
 1. Go to File > Preferences > Settings
