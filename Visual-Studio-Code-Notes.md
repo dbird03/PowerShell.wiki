@@ -8,3 +8,8 @@
 1. Go to View > Extensions
 2. Search for "PowerShell" in the Extensions Marketplace
 3. Click the green Install button
+
+### References
+[Make Visual Studio Code look and behave like PowerShell ISE | 4sysops](https://4sysops.com/archives/make-visual-studio-code-look-and-behave-like-powershell-ise/)
+
+[Setup VS Code for PowerShell | Learn PowerShell](https://www.learnpwsh.com/setup-vs-code-for-powershell/)
