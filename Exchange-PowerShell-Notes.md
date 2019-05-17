@@ -9,6 +9,8 @@ Get-MailboxJunkEmailConfiguration -Identity "user@contoso.com"
 #### View the Trusted Senders/Blocked Senders list
 ```powershell
 Get-MailboxJunkEmailConfiguration -Identity "user@contoso.com" | Select-Object -ExpandProperty TrustedSendersandDomains
+
+Get-MailboxJunkEmailConfiguration -Identity "user@contoso.com" | Select-Object -ExpandProperty BlockedSendersandDomains
 ```
 
 ***
