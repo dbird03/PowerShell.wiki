@@ -2,9 +2,10 @@
 Reference: (http://pleasework.robbievance.net/howto-easily-convert-block-of-text-into-an-array-in-powershell/)
 ```powershell
 $Array = @" 
-item1
-item2
+item 1
+item 2
 item3
+item4
 "@ -split "`n" | % { $_.trim() }
 ```
 ##### Example:
