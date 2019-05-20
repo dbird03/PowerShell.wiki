@@ -1,12 +1,12 @@
 ##  Configuring Visual Studio Code to replace PowerShell ISE
 
 #### Install PowerShell Extension
-1. Go to *View > Extensions*
+1. Go to *View > Extensions* ( <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> )
 2. Search for "PowerShell" in the Extensions Marketplace
 3. Click the green *Install* button
 
 #### Set PowerShell as the default language
-1. Go to *File > Preferences > Settings*
+1. Go to *File > Preferences > Settings* ( <kbd>Ctrl</kbd>+<kbd>,</kbd> )
 2. Under *Text Editor > Files*, specify "powershell" as the Default Language (without quotes, all lowercase)
 
 
