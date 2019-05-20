@@ -1,3 +1,31 @@
+### Easily convert block of text into an array
+Reference: (http://pleasework.robbievance.net/howto-easily-convert-block-of-text-into-an-array-in-powershell/)
+```powershell
+$Array = @" 
+item1
+item2
+item3
+"@ -split "`n" | % { $_.trim() }
+```
+##### Example:
+```powershell
+$Processes = @" 
+explorer
+spoolsv
+OneDrive
+"@ -split "`n" | % { $_.trim() }
+
+$Processes | % {Get-Process $_}
+
+Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                                                                                                                
+-------  ------    -----      -----     ------     --  -- -----------                                                                                                                                                
+   3726     125   183340     153284     551.09   8680   1 explorer                                                                                                                                                   
+    830      50    22568      27060               388   0 spoolsv                                                                                                                                                    
+    742      53    20900      16980      41.81   8144   1 OneDrive
+```
+
+***
+
 
 ### Get Windows Updates/Patches
 ```powershell
