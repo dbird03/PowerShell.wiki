@@ -8,18 +8,37 @@
 
 
 #### Set PowerShell as the default language
+##### Using the GUI
 1. Go to *File > Preferences > Settings* ( <kbd>Ctrl</kbd>+<kbd>,</kbd> )
 2. Under *Text Editor > Files*, specify "powershell" as the Default Language (without quotes, all lowercase)
 
+##### Using Settings.json
+```
+"files.defaultLanguage": "powershell",
+```
+
+
+#### Change behavior after executing script
+##### Using the GUI
+1. Go to *File > Preferences > Settings* ( <kbd>Ctrl</kbd>+<kbd>,</kbd> )
+2. Under *Extensions > PowerShell Configuration*, uncheck *Integrated Console: Focus Console On Execute*
+
+#### Using Settings.json
+```
+powershell.integratedConsole.focusConsoleOnExecute": false,
+```
+
 
 ## Keyboard Shortcuts
-|Action| Keyboard Shortcut|
+|Action|Keyboard Shortcut|
 |---|---|
 |Open Command Palette|<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>F1</kbd>|
 |Insert Snippet      |<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd>  |
 
 
 ### References
-[Make Visual Studio Code look and behave like PowerShell ISE | 4sysops](https://4sysops.com/archives/make-visual-studio-code-look-and-behave-like-powershell-ise/)
+[Make Visual Studio Code look and behave like PowerShell ISE](https://4sysops.com/archives/make-visual-studio-code-look-and-behave-like-powershell-ise/) | 4sysops
 
-[Setup VS Code for PowerShell | Learn PowerShell](https://www.learnpwsh.com/setup-vs-code-for-powershell/)
+[Setup VS Code for PowerShell](https://www.learnpwsh.com/setup-vs-code-for-powershell/) | Learn PowerShell
+
+[How to install Visual Studio Code and configure it as a replacement for the PowerShell ISE](https://www.youtube.com/watch?v=1sD-RktG_dM) | Mike F Robbins
