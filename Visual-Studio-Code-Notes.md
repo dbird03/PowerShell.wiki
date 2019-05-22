@@ -26,12 +26,15 @@
 ```
 "editor.tabCompletion": "on"
 ```
+
+
+
 #### Change behavior after executing script
 ##### Using the GUI
 1. Go to *File > Preferences > Settings* ( <kbd>Ctrl</kbd>+<kbd>,</kbd> )
 2. Under *Extensions > PowerShell Configuration*, uncheck *Integrated Console: Focus Console On Execute*
 
-#### Using Settings.json
+##### Using Settings.json
 ```
 "powershell.integratedConsole.focusConsoleOnExecute": false
 ```
