@@ -15,7 +15,7 @@
 ## Keyboard Shortcuts
 |Action| Keyboard Shortcut|
 |---|---|
-|Open Command Palette|<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>|
+|Open Command Palette|<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>F1</kbd>|
 |Insert Snippet      |<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd>  |
 
 
