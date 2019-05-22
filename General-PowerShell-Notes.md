@@ -4,14 +4,15 @@ Reference: (http://pleasework.robbievance.net/howto-easily-convert-block-of-text
 $Array = @" 
 item 1
 item 2
-item3
-item4
+item 3
+item 4
 "@ -split "`n" | % { $_.trim() }
 ```
 ##### Example:
 ```powershell
 $Processes = @" 
 explorer
+Right Click Tools Desktop
 spoolsv
 OneDrive
 "@ -split "`n" | % { $_.trim() }
@@ -20,7 +21,8 @@ $Processes | % {Get-Process $_}
 
 Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName                                                                                                                                                
 -------  ------    -----      -----     ------     --  -- -----------                                                                                                                                                
-   3726     125   183340     153284     551.09   8680   1 explorer                                                                                                                                                   
+   3726     125   183340     153284     551.09   8680   1 explorer
+    754      59   142072     141372       5.16   7632   1 Right Click Tools Desktop                                                                                                                                                   
     830      50    22568      27060               388   0 spoolsv                                                                                                                                                    
     742      53    20900      16980      41.81   8144   1 OneDrive
 ```
