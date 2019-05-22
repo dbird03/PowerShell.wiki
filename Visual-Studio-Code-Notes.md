@@ -25,9 +25,18 @@
 
 #### Using Settings.json
 ```
-powershell.integratedConsole.focusConsoleOnExecute": false,
+"powershell.integratedConsole.focusConsoleOnExecute": false
 ```
 
+#### Enable tab completion
+##### Using the GUI
+1. Go to *File > Preferences > Settings* ( <kbd>Ctrl</kbd>+<kbd>,</kbd> )
+2. Under *Text Editor > Editor*, set *Editor: Tab Completion* to on
+
+#### Using Settings.json
+```
+"editor.tabCompletion": "on"
+```
 
 ## Keyboard Shortcuts
 |Visual Studio Code Action|Keyboard Shortcut|PowerShell ISE Action|Keyboard Shortcut
