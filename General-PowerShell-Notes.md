@@ -28,6 +28,30 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 ***
 
 
+### Progress bar in a foreach loop
+```powershell
+$Counter = 1
+foreach ($item in $collection)
+{
+    Write-Progress -Activity "Querying through $($collection)" -Status "Querying $($item)" -PercentComplete (($Counter / $collection.Length) * 100)
+    # Put your code for each $item here
+    $Counter += 1
+}
+```
+##### Example:
+```powershell
+$Result = @()
+Write-Host "Querying Active Directory security groups..."
+$Counter = 1
+foreach ($Group in $Groups)
+{
+    Write-Progress -Activity "Querying Active Directory security groups..." -Status "Querying $($Group.Name)" -PercentComplete     (($Counter / $Groups.Length) * 100) 
+    $Result += Get-ADGroupMember -Identity $Group -Recursive | Get-ADUser -Properties Name | Select @{Label="Active Directory Security Group Name";Expression={$Group.Name}}, Name, Enabled
+    $Counter += 1
+}
+```
+***
+
 ### Get Windows Updates/Patches
 ```powershell
 Get-Hotfix -ComputerName SEA-SRV-01 | Select-Object HotfixID, Description, InstalledOn | Sort-Object InstalledOn
