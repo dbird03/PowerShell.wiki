@@ -30,13 +30,14 @@ powershell.integratedConsole.focusConsoleOnExecute": false,
 
 
 ## Keyboard Shortcuts
-|Action|Keyboard Shortcut|
-|---|---|
-|Open Command Palette|<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd> or <kbd>F1</kbd>|
-|Insert Snippet      |<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd>  |
+|Visual Studio Code Action|Keyboard Shortcut|PowerShell ISE Action|Keyboard Shortcut
+|---|---|---|---|
+|Open Command Palette|<kbd>F1</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>|
+|Trigger suggestion|<kbd>Ctrl</kbd>+<kbd>Space</kbd>|Start Snippet|<kbd>Ctrl</kbd>+<kbd>J</kbd>
+|Open Extension Snippets|<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd>  |
 
 
-### References
+## References
 [Make Visual Studio Code look and behave like PowerShell ISE](https://4sysops.com/archives/make-visual-studio-code-look-and-behave-like-powershell-ise/) | 4sysops
 
 [Setup VS Code for PowerShell](https://www.learnpwsh.com/setup-vs-code-for-powershell/) | Learn PowerShell
