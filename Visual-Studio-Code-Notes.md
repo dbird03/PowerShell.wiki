@@ -14,7 +14,7 @@
 
 ##### Using Settings.json
 ```
-"files.defaultLanguage": "powershell",
+"files.defaultLanguage": "powershell"
 ```
 
 #### Enable tab completion
