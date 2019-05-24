@@ -39,6 +39,12 @@
 "powershell.integratedConsole.focusConsoleOnExecute": false
 ```
 
+## Additional Recommendations
+#### Install a File Icon Theme
+1. Go to *File > Preferences > File Icon Theme* which will open the Command Palette
+2. Select *Install Additional File Icon Themes* which will open the Extensions Marketplace and list extensions tagged as icon-theme.
+3. Install an icon theme you like (recommended themes: Material Icon Theme)
+
 
 
 ## Keyboard Shortcuts
@@ -47,6 +53,8 @@
 |Open Command Palette|<kbd>F1</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>|
 |Trigger suggestion|<kbd>Ctrl</kbd>+<kbd>Space</kbd>|Start Snippet|<kbd>Ctrl</kbd>+<kbd>J</kbd>
 |Open Extension Snippets|<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd>  |
+
+
 
 
 ## References
