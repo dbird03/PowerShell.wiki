@@ -29,3 +29,25 @@ Forward emails      True    2        15346437689326960641
 ```powershell
 Get-InboxRule -Mailbox "user@contoso.com" -Identity "Forward emails" | Select-Object -Property *
 ```
+
+
+
+#### Apply retention policy to a mailbox
+```powershell
+Set-Mailbox -Identity "user@contoso.com" -RetentionPolicy "Three Year Retention Policy"
+```
+
+#### Enable archive on a mailbox
+```powershell
+Enable-Mailbox -Identity "user@contoso.com" -Archive
+```
+
+#### Grant Full Access permission to shared mailbox
+```powershell
+Add-MailboxPermission -Identity "sharedmailbox@contoso.com" -User "user@contoso.com" -AccessRights FullAccess
+```
+
+#### Grant Send As permission to shared mailbox
+```powershell
+Add-RecipientPermission -Identity "sharedmailbox@contoso.com" -Trustee "user@contoso.com" -AccessRights SendAs -Confirm:$false
+```
