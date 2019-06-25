@@ -43,7 +43,7 @@
 #### Install a File Icon Theme
 1. Go to *File > Preferences > File Icon Theme* which will open the Command Palette
 2. Select *Install Additional File Icon Themes* which will open the Extensions Marketplace and list extensions tagged as icon-theme.
-3. Install an icon theme you like (recommended themes: Material Icon Theme)
+3. Install an icon theme you like (I recommended Material Icon Theme)
 
 
 
