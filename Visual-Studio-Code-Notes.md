@@ -53,6 +53,9 @@
 |Open Command Palette|<kbd>F1</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>|
 |Trigger suggestion|<kbd>Ctrl</kbd>+<kbd>Space</kbd>|Start Snippet|<kbd>Ctrl</kbd>+<kbd>J</kbd>
 |Open Extension Snippets|<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>J</kbd>  |
+|Run Selected Text|<kbd>F8</kbd>|Run Selection|<kbd>F8</kbd>
+|Start Debugging|<kbd>F5</kbd><br>I recommend to set as <kbd>Ctrl</kbd>+<kbd>F5</kbd> to <br>replace the Start Without Debugging shortcut.|Run Script|<kbd>F5</kbd>
+|Start Without Debugging|By default, no shortcut is set.<br>I recommend to set as <kbd>F5</kbd> to <br>replace the Start Debugging shortcut.||
 
 
 
