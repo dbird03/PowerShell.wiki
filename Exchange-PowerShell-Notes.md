@@ -51,3 +51,8 @@ Add-MailboxPermission -Identity "sharedmailbox@contoso.com" -User "user@contoso.
 ```powershell
 Add-RecipientPermission -Identity "sharedmailbox@contoso.com" -Trustee "user@contoso.com" -AccessRights SendAs -Confirm:$false
 ```
+
+#### Get all public folders and their permissions
+```powershell
+Get-PublicFolder -Recurse | Get-PublicFolderClientPermission | Select-Object -Property Identity,User,AccessRights
+```
