@@ -27,18 +27,6 @@
 "editor.tabCompletion": "on"
 ```
 
-
-
-#### Change behavior after executing script
-##### Using the GUI
-1. Go to *File > Preferences > Settings* ( <kbd>Ctrl</kbd>+<kbd>,</kbd> )
-2. Under *Extensions > PowerShell Configuration*, uncheck *Integrated Console: Focus Console On Execute*
-
-##### Using Settings.json
-```
-"powershell.integratedConsole.focusConsoleOnExecute": false
-```
-
 ## Additional Recommendations
 #### Install a File Icon Theme
 1. Go to *File > Preferences > File Icon Theme* which will open the Command Palette
