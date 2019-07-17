@@ -6,7 +6,7 @@ item 1
 item 2
 item 3
 item 4
-"@ -split "`n" | % { $_.trim() }
+"@ -split "`n" | ForEach-Object { $_.trim() }
 ```
 ##### Example:
 ```powershell
