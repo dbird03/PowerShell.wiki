@@ -29,7 +29,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 ***
 
-### Using an array in an Active Directory cmdlet -Filter parameter
+### Use an array in an Active Directory cmdlet -Filter parameter
 ```powershell
 # Create the array
 $Array = @"
@@ -38,8 +38,8 @@ Human Resources
 Sales
 "@ -split "`n" | ForEach-Object { $_.trim() }
 
-# Create the filter string
-$FilterString = "Department -like '$($Array -join "' -or Department -eq '")'"
+# Create the filter string. Note the property and operators in parenthesis match the property and operator outside.
+$FilterString = "Department -like '$($Array -join "' -or Department -like '")'"
 
 # Use the filter string
 Get-ADUser -Filter $FilterString
