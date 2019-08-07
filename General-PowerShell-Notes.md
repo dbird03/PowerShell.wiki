@@ -29,6 +29,21 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
 
 ***
 
+### Using an array in an Active Directory cmdlet -Filter parameter
+```powershell
+# Create the array
+$Array = @"
+Finance
+Human Resources
+Sales
+"@ -split "`n" | ForEach-Object { $_.trim() }
+
+# Create the filter string
+$FilterString = "Department -like '$($Array -join "' -or Department -eq '")'"
+
+# Use the filter string
+Get-ADUser -Filter $FilterString
+```
 
 ### Progress bar in a foreach loop
 ```powershell
