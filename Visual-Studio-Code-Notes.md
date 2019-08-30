@@ -1,4 +1,4 @@
-##  Configuring Visual Studio Code to replace PowerShell ISE
+#  Configuring Visual Studio Code to replace PowerShell ISE
 
 
 #### Install Microsoft's PowerShell Extension
@@ -33,9 +33,14 @@
 2. Select *Install Additional File Icon Themes* which will open the Extensions Marketplace and list extensions tagged as icon-theme.
 3. Install an icon theme you like (I recommended Material Icon Theme)
 
+# Visual Studio Code Tips
+#### Open the output of a command in a new editor file
+Pipe the command to New-EditorFile
+```powershell
+Get-Process | New-EditorFile
+```
 
-
-## Keyboard Shortcuts
+# Keyboard Shortcuts
 |Visual Studio Code Action|Keyboard Shortcut|PowerShell ISE Action|Keyboard Shortcut
 |---|---|---|---|
 |Open Command Palette|<kbd>F1</kbd> or <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>P</kbd>|
@@ -48,7 +53,7 @@
 
 
 
-## References
+# References
 [Make Visual Studio Code look and behave like PowerShell ISE](https://4sysops.com/archives/make-visual-studio-code-look-and-behave-like-powershell-ise/) | 4sysops
 
 [Setup VS Code for PowerShell](https://www.learnpwsh.com/setup-vs-code-for-powershell/) | Learn PowerShell
