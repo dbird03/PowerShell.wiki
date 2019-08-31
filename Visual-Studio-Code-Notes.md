@@ -58,6 +58,8 @@ Get-Process | New-EditorFile
 
 [Setup VS Code for PowerShell](https://www.learnpwsh.com/setup-vs-code-for-powershell/) | Learn PowerShell
 
+[How to replicate the ISE experience in Visual Studio Code](https://docs.microsoft.com/en-us/powershell/scripting/components/vscode/how-to-replicate-the-ise-experience-in-vscode?view=powershell-6) | Microsoft Docs 
+
 Video: [How to install Visual Studio Code and configure it as a replacement for the PowerShell ISE](https://www.youtube.com/watch?v=1sD-RktG_dM) | Mike F Robbins
 
-Video: [Using Visual Studio Code as Your Default PowerShell Editor by Tyler Leonhardt ](https://www.youtube.com/watch?v=bGn45vIeAMM) | PowerShell.org
+Video: [Using Visual Studio Code as Your Default PowerShell Editor by Tyler Leonhardt ](https://www.youtube.com/watch?v=bGn45vIeAMM) | PowerShell.org on YouTube
