@@ -93,3 +93,9 @@ else
 }
 ```
 ***
+
+### Select only the first object instead of all objects
+```powershell
+Get-Process | Select-Object -First 1
+```
+***
