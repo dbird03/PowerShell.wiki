@@ -1,6 +1,14 @@
 # General Information
 These commands should be used after importing a PSSession to the local Exchange server or Exchange Online.
 
+## Mailboxes
+
+#### Set an Out of Office on a mailbox
+```powershell
+Set-MailboxAutoReplyConfiguration -Identity user@contoso.com -AutoReplyState Enabled -InternalMessage "I am currently on vacation until September 1st. Please contact manager@contoso.com or call 111-111-1111." -ExternalMessage "I am currently on vacation until September 1st. Please contact manager@contoso.com or call 111-111-1111."
+```
+
+
 #### View the Spam/Junk mail settings on a mailbox
 ```powershell
 Get-MailboxJunkEmailConfiguration -Identity "user@contoso.com"
