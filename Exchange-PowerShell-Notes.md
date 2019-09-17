@@ -57,6 +57,13 @@ Add-RecipientPermission -Identity "sharedmailbox@contoso.com" -Trustee "user@con
 Get-PublicFolder -Recurse | Get-PublicFolderClientPermission | Select-Object -Property Identity,User,AccessRights
 ```
 
+#### View the permissions on a mailbox and filter out system accounts and Exchange roles
+```powershell
+Get-MailboxPermission -Identity "sharedmailbox@contoso.com" |
+Where-Object {$_.user.tostring() -ne "NT AUTHORITY\SELF" -and $_.user.tostring() -notlike "S-1-5-21*" -and $_.IsInherited -eq $false}
+```
+
+
 ## Calendars & Resource Rooms
 #### View Permissions on Mailbox Calendar
 ```powershell
