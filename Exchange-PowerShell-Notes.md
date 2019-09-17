@@ -70,6 +70,11 @@ Get-MailboxPermission -Identity "sharedmailbox@contoso.com" |
 Where-Object {$_.user.tostring() -ne "NT AUTHORITY\SELF" -and $_.user.tostring() -notlike "S-1-5-21*" -and $_.IsInherited -eq $false}
 ```
 
+#### Get all mailboxes a user has access to
+```powershell
+Get-Mailbox -ResultSize Unlimited | Get-MailboxPermission -User jsmith
+```
+
 ***
 ## Calendars & Resource Rooms
 #### View Permissions on Mailbox Calendar
