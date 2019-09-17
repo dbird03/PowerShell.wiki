@@ -27,6 +27,7 @@ Handles  NPM(K)    PM(K)      WS(K)     CPU(s)     Id  SI ProcessName
     742      53    20900      16980      41.81   8144   1 OneDrive
 ```
 
+
 ***
 
 ### Use an array in an Active Directory cmdlet -Filter parameter
@@ -99,3 +100,24 @@ else
 Get-Process | Select-Object -First 1
 ```
 ***
+
+
+### Why $null should be placed on the left side of equality comparisons.
+
+Reference: [PossibleIncorrectComparisonWithNull](https://github.com/PowerShell/PSScriptAnalyzer/blob/development/RuleDocumentation/PossibleIncorrectComparisonWithNull.md) | PSScriptAnalyzer on GitHub
+
+> $null is a scalar. When the input (left side) to an operator is a scalar value, comparison operators return a Boolean value. When the input is a collection of values, the comparison operators return any matching values, or an empty array if there are no matches in the collection. The only way to reliably check if a value is $null is to place $null on the left side of the operator so that a scalar comparison is performed.
+
+> PowerShell will perform type casting left to right, resulting in incorrect comparisons when $null is cast to other scalar types.
+
+Example:
+```powershell
+PS 14:15:15 PM C:\> if (@() -eq $null) { 'true' }else { 'false' }
+false
+PS 14:15:26 PM C:\> if (@() -ne $null) { 'true' }else { 'false' }
+false
+PS 14:15:30 PM C:\> if ($null -eq @()) { 'true' }else { 'false' }
+false
+PS 14:15:31 PM C:\> if ($null -ne @()) { 'true' }else { 'false' }
+true
+```
