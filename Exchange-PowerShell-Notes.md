@@ -56,3 +56,26 @@ Add-RecipientPermission -Identity "sharedmailbox@contoso.com" -Trustee "user@con
 ```powershell
 Get-PublicFolder -Recurse | Get-PublicFolderClientPermission | Select-Object -Property Identity,User,AccessRights
 ```
+
+## Calendars & Resource Rooms
+#### View Permissions on Mailbox Calendar
+```powershell
+Get-MailboxFolderPermission -Identity "ConfRoom@contoso.com:\calendar"
+```
+
+#### Add Permissions on Mailbox Calendar
+```powershell
+Add-MailBoxFolderPermission -Identity "ConfRoom@contoso.com:\calendar" -User "jsmith@contoso.com" -AccessRights Owner 
+```
+
+#### View Users Who Have Auto Accept BookInPolicy
+```powershell
+Get-CalendarProcessing -Identity "ConfRoom@contoso.com" | Select-Object -ExpandProperty BookInPolicy 
+```
+
+
+#### Add User to Auto Accept Book In Policy
+```powershell
+Set-CalendarProcessing -Identity "ConfRoom@contoso.com" -BookInPolicy ((Get-CalendarProcessing -Identity "ConfRoom@contoso.com").BookInPolicy += "jsmith@contoso.com")
+
+```
