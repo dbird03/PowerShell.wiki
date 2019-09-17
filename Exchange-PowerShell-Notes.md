@@ -1,13 +1,12 @@
 # General Information
 These commands should be used after importing a PSSession to the local Exchange server or Exchange Online.
-
+***
 ## Mailboxes
 
 #### Set an Out of Office on a mailbox
 ```powershell
 Set-MailboxAutoReplyConfiguration -Identity user@contoso.com -AutoReplyState Enabled -InternalMessage "I am currently on vacation until September 1st. Please contact manager@contoso.com or call 111-111-1111." -ExternalMessage "I am currently on vacation until September 1st. Please contact manager@contoso.com or call 111-111-1111."
 ```
-
 
 #### View the Spam/Junk mail settings on a mailbox
 ```powershell
@@ -20,8 +19,6 @@ Get-MailboxJunkEmailConfiguration -Identity "user@contoso.com" | Select-Object -
 
 Get-MailboxJunkEmailConfiguration -Identity "user@contoso.com" | Select-Object -ExpandProperty BlockedSendersandDomains
 ```
-
-***
 
 #### View a mailbox's inbox rules
 ```powershell
@@ -37,8 +34,6 @@ Forward emails      True    2        15346437689326960641
 ```powershell
 Get-InboxRule -Mailbox "user@contoso.com" -Identity "Forward emails" | Select-Object -Property *
 ```
-
-
 
 #### Apply retention policy to a mailbox
 ```powershell
@@ -60,18 +55,13 @@ Add-MailboxPermission -Identity "sharedmailbox@contoso.com" -User "user@contoso.
 Add-RecipientPermission -Identity "sharedmailbox@contoso.com" -Trustee "user@contoso.com" -AccessRights SendAs -Confirm:$false
 ```
 
-#### Get all public folders and their permissions
-```powershell
-Get-PublicFolder -Recurse | Get-PublicFolderClientPermission | Select-Object -Property Identity,User,AccessRights
-```
-
 #### View the permissions on a mailbox and filter out system accounts and Exchange roles
 ```powershell
 Get-MailboxPermission -Identity "sharedmailbox@contoso.com" |
 Where-Object {$_.user.tostring() -ne "NT AUTHORITY\SELF" -and $_.user.tostring() -notlike "S-1-5-21*" -and $_.IsInherited -eq $false}
 ```
 
-
+***
 ## Calendars & Resource Rooms
 #### View Permissions on Mailbox Calendar
 ```powershell
@@ -92,5 +82,10 @@ Get-CalendarProcessing -Identity "ConfRoom@contoso.com" | Select-Object -ExpandP
 #### Add User to Auto Accept Book In Policy
 ```powershell
 Set-CalendarProcessing -Identity "ConfRoom@contoso.com" -BookInPolicy ((Get-CalendarProcessing -Identity "ConfRoom@contoso.com").BookInPolicy += "jsmith@contoso.com")
-
+```
+***
+## Public Folders
+#### Get all public folders and their permissions
+```powershell
+Get-PublicFolder -Recurse | Get-PublicFolderClientPermission | Select-Object -Property Identity,User,AccessRights
 ```
