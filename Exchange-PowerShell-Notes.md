@@ -1,5 +1,14 @@
 # General Information
 These commands should be used after importing a PSSession to the local Exchange server or Exchange Online.
+
+***
+## General Notes
+
+#### Find an email address and what type of recipient it is (User Mailbox, Shared Mailbox, Mail Contact, etc.)
+```powershell
+Get-Recipient unknownemailaddress@contoso.com
+```
+
 ***
 ## Mailboxes
 
