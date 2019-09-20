@@ -92,11 +92,14 @@ Add-MailBoxFolderPermission -Identity "ConfRoom@contoso.com:\calendar" -User "js
 Get-CalendarProcessing -Identity "ConfRoom@contoso.com" | Select-Object -ExpandProperty BookInPolicy 
 ```
 
-
 #### Add User to Auto Accept Book In Policy
 ```powershell
 Set-CalendarProcessing -Identity "ConfRoom@contoso.com" -BookInPolicy ((Get-CalendarProcessing -Identity "ConfRoom@contoso.com").BookInPolicy += "jsmith@contoso.com")
 ```
+
+### Links
+[Exchange: Configuring the Resource Booking Attendant with PowerShell](https://itpro.outsidesys.com/2017/11/06/exchange-configuring-the-resource-booking-attendant-with-powershell/) | Outside Sys
+
 ***
 ## Public Folders
 #### Get all public folders and their permissions
