@@ -10,6 +10,14 @@ Get-Recipient unknownemailaddress@contoso.com
 ```
 
 ***
+
+## Running PowerShell Jobs in Exchange Online
+[Running PowerShell cmdlets for large numbers of users in Office 365](https://techcommunity.microsoft.com/t5/Exchange-Team-Blog/Running-PowerShell-cmdlets-for-large-numbers-of-users-in-Office/ba-p/604280)
+
+[Using variables with Invoke-Command in Remote PowerShell sessions in Exchange Online](https://www.michev.info/Blog/Post/1687/using-variables-with-invoke-command-in-remote-powershell-sessions-in-exchange-online)
+
+
+***
 ## Mailboxes
 
 #### Set an Out of Office on a mailbox
