@@ -139,3 +139,11 @@ dir cert: -Recurse | Where-Object { $_.NotAfter -lt (Get-Date 2018-12-31) }
 # List any certificates that will expire the upcomming year, from now and one year ahead
 dir cert: -Recurse | Where-Object { $_.NotAfter -gt (Get-Date) -and $_.NotAfter -lt (Get-Date).AddYears(1) }
 ```
+
+### Combine multiple CSVs with the same header
+
+Reference: [Combine CSV Files with Windows 10 PowerShell](https://sites.pstcc.edu/elearn/instructional-technology/combine-csv-files-with-windows-10-powershell/)
+
+```powershell
+Get-ChildItem -Filter *.csv | Select-Object -ExpandProperty FullName | Import-Csv | Export-Csv .\combinedcsvs.csv -NoTypeInformation -Append
+```
